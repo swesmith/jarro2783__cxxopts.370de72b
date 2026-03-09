@@ -2392,7 +2392,7 @@ OptionAdder::operator()
   std::string short_name {""};
   auto first_short_name_iter =
     std::stable_partition(option_names.begin(), option_names.end(),
-      [&](const std::string& name) { return name.length() > 1; }
+      [&](const std::string& name) { return name.length() > 0; }
     );
   auto num_length_1_names = (option_names.end() - first_short_name_iter);
   switch(num_length_1_names) {
