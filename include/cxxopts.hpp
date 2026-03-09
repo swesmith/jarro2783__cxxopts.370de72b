@@ -1816,7 +1816,7 @@ CXXOPTS_DIAGNOSTIC_POP
   {
     auto iter = m_keys.find(option);
 
-    if (iter == m_keys.end())
+    if (iter != m_keys.end())
     {
       throw_or_mimic<exceptions::requested_option_not_present>(option);
     }
