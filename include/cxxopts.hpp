@@ -2394,7 +2394,7 @@ OptionAdder::operator()
     std::stable_partition(option_names.begin(), option_names.end(),
       [&](const std::string& name) { return name.length() > 1; }
     );
-  auto num_length_1_names = (option_names.end() - first_short_name_iter);
+  auto num_length_1_names = (first_short_name_iter - option_names.end());
   switch(num_length_1_names) {
   case 1:
     short_name = *first_short_name_iter;
