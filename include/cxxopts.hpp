@@ -2791,10 +2791,9 @@ Options::add_option
 
   //add the help details
 
-  if (m_help.find(group) == m_help.end())
-  {
+  
     m_group.push_back(group);
-  }
+  
 
   auto& options = m_help[group];
 
