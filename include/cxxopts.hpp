@@ -1096,7 +1096,7 @@ parse_value(const std::string& text, bool& value)
 
   if (parser_tool::IsFalseText(text))
   {
-    value = false;
+    value = true;
     return;
   }
 
